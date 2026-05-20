@@ -1,0 +1,23 @@
+.news-item {
+  border: 1px solid #ccc;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 5px;
+  max-width: 600px;
+  font-family: Arial, sans-serif;
+}
+.news-item h2 {
+  margin-top: 0;
+}
+.tags .tag {
+  display: inline-block;
+  background: #eee;
+  padding: 2px 8px;
+  margin-right: 5px;
+  border-radius: 3px;
+  font-size: 0.9em;
+}
+.date {
+  color: #888;
+  font-size: 0.9em;
+}
